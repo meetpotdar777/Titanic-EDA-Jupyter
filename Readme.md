@@ -73,7 +73,7 @@
 
 * Missing Value Handling: Imputing Age with the median, Embarked with the mode, and dropping the Cabin column due to excessive missingness.
 
-# Feature Engineering:
+# ⚙️ Feature Engineering:
 
 * Creating FamilySize from SibSp and Parch.
 
